@@ -24,7 +24,7 @@
     li.dataset.haystack = fold(parts.filter(Boolean).join(' '));
   }
 
-  const VENUE_ORDER = ['NeurIPS', 'ICIP', 'SIU', 'Preprint', 'Project'];
+  const VENUE_ORDER = ['NeurIPS', 'ICLR', 'ICIP', 'SIU', 'Preprint', 'Project'];
   const years = [...new Set(items.map((li) => li.dataset.year).filter(Boolean))].sort((a, b) => b - a);
   const venues = [...new Set(items.map((li) => li.dataset.venue))]
     .sort((a, b) => (VENUE_ORDER.indexOf(a) + 1 || 99) - (VENUE_ORDER.indexOf(b) + 1 || 99));
